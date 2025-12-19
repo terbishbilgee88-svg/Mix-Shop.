@@ -1,0 +1,110 @@
+.color{
+	background-color:red;
+	height:150px;
+	margin-top:20px;
+	
+	
+}
+.header .logo{
+	width:60px;
+	
+}
+.header .logo:hover{
+	width:67px;
+	border:2px solid black;
+	
+}
+.header{
+	background-color:#696969;
+	
+}
+.header .menu a{
+	color:white;
+	margin-right:15px;
+	font-size:19;
+	text-decoration:NONE;
+	transition:0.3s;
+	
+}
+.header .menu a:hover{
+	color:yellow;
+	border-bottom: 2px solid #fff;
+	font-size:23PX;
+}
+.header .menu{
+		margin-top:22px;
+}
+.header .srch{
+	margin-top:22px;
+}
+.header .icon i{
+	font-size:40px;
+	padding:10px;
+	
+}
+.header .icon i:hover{
+	font-size:46px;
+	
+}
+.body{
+color:#black;}
+	
+{
+	width:10px;
+	
+}
+ html,
+    body {
+      position: relative;
+      height: 100%;
+    }
+
+    body {
+      background: #000;
+      font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+    }
+
+    .swiper {
+      width: 50%;
+      padding-top: 50px;
+      padding-bottom: 50px;
+    }
+
+    .swiper-slide {
+      background-position: center;
+      background-size: cover;
+      width: 10px;
+      height: 30 px;
+    }
+
+    .swiper-slide img {
+      display: block;
+      width: 300px;
+    }
+
+.header1{
+	position:relative;
+	border:3px solid #000;
+	BORDER-RADIUS:30px;
+	height:300px;
+	
+}
+*{
+	box-sizing:border-box;
+}
+
+.header1 .img1{
+	width:200px;
+	height:200px;
+}
+
+ 
+ .img2{
+	 position:absolute;
+	 left:0;
+	 opacity:0;
+ }
